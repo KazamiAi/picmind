@@ -1,0 +1,1 @@
+ALTER TABLE image_info ADD COLUMN ai_preview_adopted BOOLEAN NOT NULL DEFAULT FALSE;

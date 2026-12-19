@@ -1,0 +1,145 @@
+.social-panel { padding: 43px 0 52px; }
+.social-heading { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 32px; }
+.social-heading .eyebrow { font-size: 9px; margin-bottom: 17px; }
+.social-heading h1 { font-size: clamp(27px, 3vw, 38px); line-height: 1.35; letter-spacing: -.6px; font-weight: 600; margin: 0; }
+.social-heading p:last-child { font-size: 13px; line-height: 1.9; color: #7b897c; margin: 15px 0 0; }
+.social-hero-mark { color: #92b096; font-size: 100px; line-height: 1; padding-right: 6%; transform: rotate(-12deg); }
+.social-tabs { display: flex; gap: 29px; border-bottom: 1px solid #dfe6da; margin-bottom: 25px; overflow-x: auto; scrollbar-width: thin; }
+.social-tabs > button { display: flex; align-items: center; gap: 7px; position: relative; border: 0; background: transparent; color: #84917e; padding: 15px 0 18px; font-size: 13px; white-space: nowrap; }
+.social-tabs > button.active { color: #176b5a; font-weight: 650; }
+.social-tabs > button.active::after { content: ''; width: 26px; height: 3px; border-radius: 3px; background: #176b5a; position: absolute; bottom: 0; left: calc(50% - 13px); }
+.social-unread { display: inline-flex; align-items: center; justify-content: center; background: #bc7569; color: white; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 12px; font-size: 10px; font-weight: 500; line-height: 1; }
+.social-list-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 23px; }
+.social-list-toolbar h2, .social-conversation-heading h2 { display: flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 600; margin: 0; }
+.social-list-toolbar h2 > span { font-size: 10px; color: #76906e; padding: 5px 8px; background: #eaf0e4; border-radius: 5px; }
+.social-search { display: flex; gap: 8px; width: 330px; }
+.social-search .el-input { min-width: 100px; font-size: 12px; }
+.social-list-area { min-height: 290px; }
+.social-section-note { margin: -8px 0 22px; font-size: 12px; line-height: 1.8; color: #84917d; }
+.social-user-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 19px; }
+.social-user-card { padding: 25px 18px 21px; background: #fff; border: 1px solid #e2e8dc; border-radius: 13px; text-align: center; transition: border-color .2s, box-shadow .2s; min-width: 0; }
+.social-user-card:hover { border-color: #c5d7c2; box-shadow: 0 8px 22px #23422b06; }
+.social-user-main { display: flex; flex-direction: column; align-items: center; border: 0; padding: 0; width: 100%; background: transparent; }
+.social-user-main strong { display: block; max-width: 100%; font-size: 15px; line-height: 1.6; font-weight: 600; margin-top: 12px; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.social-user-main > small { font-size: 10px; color: #96a28c; margin-top: 3px; }
+.social-avatar { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; width: 40px; height: 40px; overflow: hidden; border-radius: 50%; background: #e7eedf; color: #678762; font-size: 15px; }
+.social-avatar img { width: 100%; height: 100%; object-fit: cover; }
+.social-avatar-large { width: 62px; height: 62px; font-size: 23px; }
+.social-relationship { display: inline-flex; align-items: center; color: #8b9984; font-size: 10px; line-height: 1.6; padding: 4px 8px; border-radius: 4px; background: #f3f5ee; margin-top: 12px; }
+.social-relationship.mutual { color: #42826a; background: #eaf3e9; }
+.social-user-stats { display: flex; align-items: center; justify-content: center; gap: 24px; font-size: 14px; margin: 20px 0; }
+.social-user-stats small { font-size: 10px; color: #99a28f; margin-left: 3px; }
+.social-card-actions { display: flex; justify-content: center; gap: 7px; }
+.social-card-actions .el-button { margin-left: 0; padding-left: 14px; padding-right: 14px; font-size: 12px; }
+.social-empty { min-height: 290px; border: 1px dashed #dbe4d5; border-radius: 12px; background: #f4f7ef; padding: 32px 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+.social-empty > span { color: #98b08e; font-size: 34px; }
+.social-empty h3 { font-size: 17px; font-weight: 500; margin: 16px 0 0; }
+.social-empty p { color: #8a9781; font-size: 12px; line-height: 1.8; margin: 12px 0 20px; }
+.social-error { display: flex; gap: 12px; align-items: center; color: #a55f54; font-size: 12px; line-height: 1.8; padding: 11px 15px; background: #fff3ed; border: 1px solid #f0ddd2; border-radius: 8px; }
+.social-spotlight { min-height: 108px; display: flex; align-items: center; gap: 22px; position: relative; border: 1px solid #d9e6d5; border-radius: 12px; padding: 22px 42px 22px 22px; background: #eff5ea; margin-bottom: 23px; }
+.social-spotlight .social-error { margin: 0; }
+.social-spotlight .social-relationship { margin: 0; flex-shrink: 0; }
+.social-spotlight-close { position: absolute; top: 5px; right: 8px; background: transparent; border: 0; font-size: 21px; color: #93a28a; line-height: 1; padding: 5px; }
+.social-identity { display: flex; align-items: center; gap: 12px; border: 0; background: transparent; padding: 0; text-align: left; min-width: 0; }
+.social-identity > span:last-child { min-width: 0; }
+.social-identity strong { display: block; font-size: 14px; font-weight: 600; line-height: 1.5; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.social-identity small { display: block; font-size: 10px; color: #8b9b81; margin-top: 5px; }
+.social-user-actions { display: flex; gap: 7px; margin-left: auto; }
+.social-user-actions .el-button { margin: 0; font-size: 12px; }
+.social-link { padding: 4px; background: transparent; border: 0; color: #55836d; font-size: 11px; white-space: nowrap; }
+.social-messaging { display: grid; grid-template-columns: 300px minmax(0, 1fr); min-height: 595px; border: 1px solid #dee6d8; border-radius: 14px; overflow: hidden; background: #fff; }
+.social-conversation-sidebar { min-width: 0; border-right: 1px solid #e4e9df; background: #fbfcf8; }
+.social-conversation-heading { display: flex; align-items: center; justify-content: space-between; padding: 22px 18px; gap: 12px; }
+.social-conversation-heading h2 { font-size: 15px; }
+.social-conversations { max-height: 600px; overflow-y: auto; }
+.social-conversation { width: 100%; border: 0; background: transparent; padding: 15px 16px; display: flex; align-items: center; gap: 10px; text-align: left; border-left: 3px solid transparent; }
+.social-conversation:hover { background: #f1f5eb; }
+.social-conversation.active { border-left-color: #327e61; background: #eaf1e4; }
+.social-conversation-summary { min-width: 0; flex: 1; }
+.social-conversation-summary strong { display: block; font-size: 12px; line-height: 1.5; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.social-conversation-summary small { display: block; font-size: 11px; color: #8d9b83; margin-top: 6px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.social-conversation-meta { align-self: stretch; display: flex; align-items: flex-end; flex-direction: column; justify-content: space-between; gap: 8px; min-width: 30px; }
+.social-conversation-meta time { color: #9aa58f; font-size: 9px; }
+.social-sidebar-empty { padding: 15px 20px 30px; text-align: center; color: #7f8d75; font-size: 12px; line-height: 1.8; }
+.social-sidebar-empty > span { display: block; font-size: 11px; color: #98a28b; margin-bottom: 18px; }
+.social-sidebar-empty .social-error { padding: 8px; }
+.social-chat { display: flex; min-width: 0; flex-direction: column; }
+.social-chat-heading { min-height: 81px; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 18px 23px; border-bottom: 1px solid #eaf0e3; }
+.social-chat-heading .social-identity { flex: 1; }
+.social-chat-heading .social-identity strong { font-size: 13px; }
+.social-chat-error { display: flex; align-items: center; justify-content: space-between; gap: 15px; font-size: 11px; padding: 10px 20px; color: #a36652; background: #fff5ed; }
+.social-message-wrap { flex: 1; min-height: 300px; position: relative; background: #f9fbf6; }
+.social-message-list { height: 350px; overflow-y: auto; padding: 16px 24px 23px; overscroll-behavior: contain; }
+.social-chat-note { text-align: center; font-size: 10px; line-height: 1.8; color: #a0aa96; margin: 0 0 23px; }
+.social-message { display: flex; align-items: flex-start; flex-direction: column; margin: 0 0 17px; }
+.social-message > p { max-width: 84%; min-width: 35px; margin: 0; padding: 11px 14px; color: #486044; background: #fff; border: 1px solid #e4eadc; border-radius: 2px 12px 12px; font-size: 13px; line-height: 1.75; white-space: pre-wrap; overflow-wrap: anywhere; }
+.social-message > small { display: flex; gap: 10px; color: #a0aa94; font-size: 9px; line-height: 1.7; margin-top: 5px; padding: 0 3px; }
+.social-message.mine { align-items: flex-end; }
+.social-message.mine > p { color: #fff; background: #327862; border-color: #327862; border-radius: 12px 2px 12px 12px; }
+.social-new-messages { position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); border: 1px solid #d6e2cd; border-radius: 20px; padding: 7px 15px; background: #fff; color: #487d60; font-size: 11px; box-shadow: 0 4px 15px #35532510; white-space: nowrap; }
+.social-message-form { padding: 16px 20px; border-top: 1px solid #e8eddf; }
+.social-message-form .el-textarea__inner { box-shadow: none; background: #f7f9f3; padding: 10px 12px 22px; color: #405e3f; font-size: 12px; }
+.social-message-form .el-input__count { background: transparent; font-size: 9px; color: #9aa78e; }
+.social-composer-actions { display: flex; align-items: center; justify-content: space-between; gap: 15px; margin-top: 12px; }
+.social-composer-actions > small { font-size: 10px; color: #99a58d; }
+.social-composer-actions .el-button { font-size: 12px; }
+.social-chat-restriction { font-size: 11px; line-height: 1.8; color: #9b8e70; margin: 0 0 9px; }
+.social-chat-placeholder { align-items: center; justify-content: center; text-align: center; padding: 45px 20px; background: #f8faf4; }
+.social-chat-placeholder > span { font-size: 43px; line-height: 1; color: #9bb28d; }
+.social-chat-placeholder h3 { font-size: 18px; font-weight: 500; margin: 23px 0 14px; }
+.social-chat-placeholder p { color: #87977c; font-size: 12px; line-height: 1.8; margin: 0 0 10px; }
+.social-chat-placeholder > small { color: #a1ac96; font-size: 10px; }
+@media (max-width: 1150px) {
+  .social-user-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .social-messaging { grid-template-columns: 255px minmax(0, 1fr); }
+  .social-spotlight { flex-wrap: wrap; gap: 16px; }
+  .social-user-actions { margin-left: 0; }
+}
+@media (max-width: 780px) {
+  .social-panel { padding-top: 31px; }
+  .social-hero-mark { font-size: 70px; padding-right: 2%; }
+  .social-heading p:last-child { max-width: 410px; font-size: 12px; }
+  .social-tabs { gap: 23px; }
+  .social-user-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+  .social-messaging { grid-template-columns: 1fr; min-height: auto; }
+  .social-conversation-sidebar { border-right: 0; border-bottom: 1px solid #e4e9df; }
+  .social-conversation-heading { padding: 15px 18px; }
+  .social-conversations { display: flex; overflow-x: auto; overflow-y: hidden; max-height: none; padding-bottom: 4px; }
+  .social-conversation { width: 235px; flex: 0 0 auto; border-left: 0; border-bottom: 3px solid transparent; padding: 12px 14px; }
+  .social-conversation.active { border-left-color: transparent; border-bottom-color: #327e61; }
+  .social-chat-placeholder { min-height: 320px; }
+  .social-message-list { height: 330px; padding: 15px 18px 20px; }
+  .social-chat-heading { padding: 16px 18px; }
+  .social-message-form { padding: 14px 16px; }
+}
+@media (max-width: 480px) {
+  .social-heading { margin-bottom: 23px; }
+  .social-heading h1 { font-size: 26px; }
+  .social-heading .eyebrow { letter-spacing: 1px; font-size: 8px; }
+  .social-hero-mark { display: none; }
+  .social-tabs { gap: 22px; margin-bottom: 22px; }
+  .social-tabs > button { font-size: 12px; padding-top: 12px; padding-bottom: 15px; }
+  .social-list-toolbar { align-items: stretch; flex-direction: column; gap: 15px; }
+  .social-list-toolbar h2 { font-size: 17px; }
+  .social-list-toolbar > .el-button { align-self: flex-start; }
+  .social-search { width: 100%; }
+  .social-user-card { padding: 20px 10px 17px; }
+  .social-avatar-large { width: 54px; height: 54px; font-size: 21px; }
+  .social-user-main strong { font-size: 13px; }
+  .social-user-stats { gap: 14px; margin: 17px 0; font-size: 12px; }
+  .social-card-actions { flex-direction: column; gap: 7px; }
+  .social-card-actions .el-button { width: 100%; font-size: 11px; }
+  .social-spotlight { padding: 20px 24px 17px 16px; gap: 14px; }
+  .social-spotlight .social-identity { max-width: calc(100% - 10px); }
+  .social-spotlight .social-relationship { margin-left: 0; }
+  .social-user-actions { width: 100%; flex-wrap: wrap; gap: 6px; }
+  .social-user-actions .el-button { font-size: 11px; padding-left: 11px; padding-right: 11px; }
+  .social-chat-heading { gap: 7px; }
+  .social-chat-heading .social-avatar { width: 35px; height: 35px; }
+  .social-chat-heading .social-identity { gap: 8px; }
+  .social-chat-heading .social-identity strong { max-width: 165px; }
+  .social-chat-heading .social-identity small { font-size: 9px; }
+  .social-message > p { max-width: 91%; font-size: 12px; }
+  .social-composer-actions > small { font-size: 8px; }
+  .social-message-list { height: 320px; }
+}

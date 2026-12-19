@@ -1,0 +1,78 @@
+server:
+  port: ${SERVER_PORT:8080}
+  shutdown: graceful
+  tomcat:
+    connection-timeout: 10s
+spring:
+  application:
+    name: picmind
+  config:
+    import: "optional:file:./.env[.properties],optional:file:./application-local.yml"
+  datasource:
+    url: ${DB_URL:jdbc:mysql://localhost:3306/picmind?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai}
+    username: ${DB_USERNAME:picmind}
+    password: ${DB_PASSWORD:}
+    hikari:
+      maximum-pool-size: 12
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:}
+      timeout: 3s
+  mail:
+    host: ${MAIL_HOST:smtp.qq.com}
+    port: ${MAIL_PORT:465}
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail.smtp.auth: ${MAIL_AUTH:true}
+      mail.smtp.ssl.enable: ${MAIL_SSL:true}
+      mail.smtp.connectiontimeout: 5000
+      mail.smtp.timeout: 5000
+      mail.smtp.writetimeout: 5000
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 55MB
+  mvc:
+    async:
+      request-timeout: 30m
+  flyway:
+    enabled: true
+mybatis-plus:
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    banner: false
+    db-config:
+      id-type: auto
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+picmind:
+  allowed-origin: ${FRONTEND_ORIGIN:http://localhost:5173}
+  cookie-secure: ${COOKIE_SECURE:false}
+  storage-path: ${STORAGE_PATH:./data/uploads}
+  mail-from: ${MAIL_FROM:${MAIL_USERNAME:}}
+  ai:
+    primary: ${AI_PRIMARY:zhipu}
+    fallback-enabled: ${AI_FALLBACK_ENABLED:true}
+    endpoint: ${ZHIPU_ENDPOINT:https://open.bigmodel.cn/api/paas/v4/chat/completions}
+    api-key: ${ZHIPU_API_KEY:}
+    model: ${ZHIPU_MODEL:glm-4.6v-flash}
+    timeout-seconds: 60
+    openai:
+      base-url: ${OPENAI_BASE_URL:}
+      endpoint: ${OPENAI_ENDPOINT:}
+      api-key: ${OPENAI_API_KEY:}
+      model: ${OPENAI_MODEL:}
+      proxy-host: ${OPENAI_PROXY_HOST:}
+      proxy-port: ${OPENAI_PROXY_PORT:0}
+    qwen:
+      endpoint: ${QWEN_ENDPOINT:https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions}
+      api-key: ${QWEN_API_KEY:}
+      model: ${QWEN_MODEL:qwen3-vl-plus}
+logging:
+  level:
+    com.picmind: INFO
